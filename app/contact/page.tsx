@@ -108,22 +108,6 @@ export default function ContactPage() {
                       </div>
                     </div>
                   </a>
-                  <a
-                    href={`https://www.google.com/maps?q=${encodeURIComponent(SITE.addressSecondary)}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex gap-3 items-start"
-                  >
-                    <MapPin size={18} strokeWidth={1.6} className="mt-0.5 shrink-0 text-terracotta-soft" />
-                    <div>
-                      <div className="text-[10px] uppercase tracking-[0.2em] text-paper/60 font-semibold">
-                        Boutique — Brasles
-                      </div>
-                      <div className="text-paper/90 text-[14px] group-hover:text-paper transition-colors">
-                        {SITE.addressSecondary}
-                      </div>
-                    </div>
-                  </a>
                 </div>
 
                 {/* Email */}

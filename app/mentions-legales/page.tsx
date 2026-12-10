@@ -14,7 +14,6 @@ export default function MentionsLegalesPage() {
       </p>
       <ul>
         <li>Siège / boutique : {SITE.address}</li>
-        <li>Boutique secondaire : {SITE.addressSecondary}</li>
         <li>Téléphone : {SITE.phone}</li>
         <li>SIRET : {SITE.siret}</li>
         <li>

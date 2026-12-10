@@ -148,10 +148,6 @@ export default function Footer() {
               <MapPin size={14} strokeWidth={1.5} className="mt-0.5 shrink-0 text-terracotta-soft" />
               <span>{SITE.address}</span>
             </div>
-            <div className="flex items-start gap-2 text-[13px] text-paper/85 mb-3">
-              <MapPin size={14} strokeWidth={1.5} className="mt-0.5 shrink-0 text-terracotta-soft" />
-              <span>{SITE.addressSecondary}</span>
-            </div>
             <motion.a
               href={SITE.phoneHref}
               whileHover={{ x: 4 }}

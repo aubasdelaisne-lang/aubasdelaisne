@@ -450,7 +450,7 @@ export default function BoutiquePage() {
           <SectionHeader
             eyebrow="Infos pratiques"
             title="Venir nous voir."
-            lede="Nos horaires d'ouverture et nos adresses — la boutique et le point de dépôt des dons."
+            lede="Nos horaires d'ouverture et notre adresse — la boutique et le point de dépôt des dons."
           />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
           {/* Horaires — plaque émail */}
@@ -488,17 +488,6 @@ export default function BoutiquePage() {
                     </div>
                     <p className="font-display text-xl text-paper leading-snug mt-1">
                       {SITE.address}
-                    </p>
-                  </div>
-                </div>
-                <div className="flex gap-3 items-start">
-                  <MapPin size={18} strokeWidth={1.6} className="mt-1 shrink-0 text-terracotta-soft" />
-                  <div>
-                    <div className="text-[10px] uppercase tracking-[0.2em] text-paper/60 font-semibold">
-                      Boutique — Brasles
-                    </div>
-                    <p className="font-display text-lg text-paper/85 leading-snug mt-1">
-                      {SITE.addressSecondary}
                     </p>
                   </div>
                 </div>
