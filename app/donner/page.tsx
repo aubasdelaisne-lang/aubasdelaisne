@@ -120,7 +120,7 @@ export default function DonnerPage() {
                 Dépôt de dons
               </div>
               <p className="text-[15px] text-paper/90 leading-relaxed mb-4">
-                Le dépôt de dons se fait <strong className="text-paper font-semibold">sans rendez-vous</strong>, directement à la ressourcerie de Château-Thierry.
+                Le dépôt de dons s&apos;effectue directement à la ressourcerie Au Bas de l&apos;Aisne, à Château-Thierry. Nous vous recommandons de <strong className="text-paper font-semibold">prendre rendez-vous</strong> afin de faciliter votre dépôt.
               </p>
               <p className="text-[13px] text-paper/70 leading-relaxed mb-2">
                 {SITE.address}
@@ -128,7 +128,7 @@ export default function DonnerPage() {
               <div className="mt-4 flex items-start gap-2 text-[13px] text-terracotta-soft">
                 <AlertCircle size={14} strokeWidth={1.8} className="shrink-0 mt-0.5" />
                 <span>
-                  <strong className="font-semibold">Exception :</strong> les meubles sont acceptés uniquement sur rendez-vous.
+                  Les apports sans rendez-vous restent possibles, mais pourront être refusés selon nos disponibilités et nos capacités d&apos;accueil. Les meubles sont acceptés uniquement sur rendez-vous.
                 </span>
               </div>
               <a
@@ -164,8 +164,8 @@ export default function DonnerPage() {
                 Un appel, c'est parti.
               </h2>
               <p className="mt-5 text-paper/85 text-[15px] max-w-md mx-auto leading-relaxed">
-                Dépôt sans rendez-vous aux horaires d'ouverture. Pour les meubles,
-                appelez-nous pour convenir d'un créneau de collecte ou de dépôt.
+                Un coup de fil pour caler votre dépôt, et tout est plus simple.
+                Pour les meubles, le rendez-vous est indispensable.
               </p>
               <a
                 href={SITE.phoneHref}
